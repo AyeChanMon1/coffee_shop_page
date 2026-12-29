@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bean Boutique Home Page</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- PLUGIN: Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+
+  <!-- Customize CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <!-- Welcome Message -->
+  <div class="welcome-message" id="welcomeMessage">
+    <div class="welcome">
+      <i class="bi bi-cup-hot-fill"></i>
+      <div>
+        <h4>Welcome to Bean Boutique!</h4>
+        <p>Discover your perfect cup of coffee 🤎</p>
+      </div>
+      <button type="button" class="welcome-close" id="welcomeClose" aria-label="Close">
+        &times;
+      </button>
+    </div>
+  </div>
+  <!-- 1: Header Area -->
+  <header class="shop-header-container">
+    <nav class="navbar navbar-expand-lg px-3">
+      <a href="index.html" class="navbar-brand fw-bold shop-logo">
+        Bean Boutique Coffee Shop
+      </a>
+      <div class="d-flex align-items-center order-lg-last ms-auto">
+        <!-- cart -->
+        <a href="cart.html" class="btn me-2 me-lg-0 text-decoration-none position-relative
+                shop-cart-outline    ">
+          <i class="bi bi-basket-fill"></i>
+          <span class="d-none d-sm-inline ms-1">Cart</span>
+          <span class="position-absolute top-0 start-100 
+                translate-middle badge rounded-pill bg-danger shop-cart-badge" id="shopCartBadge">
+            0
+          </span>
+        </a>
+        <!-- Hamburger -->
+        <button type="button" class="navbar-toggler" data-bs-toggle="offcanvas" data-bs-target="#shopNavLinks"
+          aria-controls="shopNavLinks" aria-label="Open menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+
+      <!-- Sidebar Menu -->
+      <div class="offcanvas-lg offcanvas-end" tabindex="-1" id="shopNavLinks">
+
+        <!-- Sidebar Header -->
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title">
+            Bean Boutique
+          </h5>
+
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#shopNavLinks"
+            aria-label="Close">
+          </button>
+        </div>
+
+        <!-- Sidebar Body -->
+        <div class="offcanvas-body">
+          <ul class="navbar-nav mb-2 mb-lg-0 fw-semibold">
+            <li class="nav-item">
+              <a href="index.html" class="nav-link active">Home</a>
+            </li>
+            <li class="nav-item">
+              <a href="coffees.html" class="nav-link">Coffee Selection</a>
+            </li>
+            <li class="nav-item">
+              <a href="equipments.html" class="nav-link">Brewing Equipment</a>
+            </li>
+            <li class="nav-item">
+              <a href="events.html" class="nav-link">Events and Workshops</a>
+            </li>
+            <li class="nav-item">
+              <a href="subscriptions.html" class="nav-link">Special Offers and Subscriptions</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!--2: Main Area-->
+  <main>
+    <!-- Swiper Photos -->
+    <section class="swiper shop-swiper-container">
+      <div class="swiper-wrapper"> <!--swiper wrapper-->
+        <!-- Swiper 1 -->
+        <div class="swiper-slide">
+          <!-- 1: image -->
+          <img src="images/swipe1.png" alt="Freshly brewed coffee">
+          <!-- 2: overlay area over image -->
+          <div class="shop-slide-overlay"></div>
+          <!-- 3: text on overlay -->
+          <div class="container shop-slide-content">
+            <span class="shop-overlay-subtitle">
+              WELCOME TO BEAN BOUTIQUE
+            </span>
+            <h1>Discover Your Perfect Cup</h1>
+            <p>Freshly roasted beans, brewed with love.</p>
+            <a href="coffees.html" class="btn btn-warning btn-lg">
+              Coffees Menu
+            </a>
+          </div>
+        </div>
+        <!-- Swiper 2 -->
+        <div class="swiper-slide">
+          <!-- 1: image -->
+          <img src="images/swiper2.png" alt="Coffee workshop">
+          <!-- 2: overlay area over image -->
+          <div class="shop-slide-overlay"></div>
+          <!-- 3: text on overlay -->
+          <div class="container shop-slide-content">
+            <span class="shop-overlay-subtitle">
+              JOIN US
+            </span>
+            <h1>Learn at Our Workshops</h1>
+            <p>Taste, brew and learn with our coffee experts.</p>
+            <a href="events.html" class="btn btn-warning btn-lg">
+              See Events
+            </a>
+          </div>
+        </div>
+        <!-- Swiper 3 -->
+        <div class="swiper-slide">
+          <!-- 1: image -->
+          <img src="images/swiper3.jpg" alt="Matcha">
+          <!-- 2: overlay area over image -->
+          <div class="shop-slide-overlay"></div>
+          <!-- 3: text on overlay -->
+          <div class="container shop-slide-content">
+            <span class="shop-overlay-subtitle">
+              COMING SOON
+            </span>
+            <h1>Matcha Is Coming</h1>
+            <p>Smooth, creamy and freshly whisked.</p>
+            <a href="coffees.html" class="btn btn-warning btn-lg">
+              Coffee Menu
+            </a>
+          </div>
+        </div>
+        <!-- Swiper 4 -->
+        <div class="swiper-slide">
+          <!-- 1: image -->
+          <img src="images/swiper4.jpg" alt="Brewing equipment">
+          <!-- 2: overlay area over image -->
+          <div class="shop-slide-overlay"></div>
+          <!-- 3: text on overlay -->
+          <div class="container shop-slide-content">
+            <span class="shop-overlay-subtitle">
+              BREW AT HOME
+            </span>
+            <h1>Brew Like a Barista</h1>
+            <p>Grinders, kettles and brewers for every kitchen.</p>
+            <a href="equipments.html" class="btn btn-warning btn-lg">
+              View Equipments
+            </a>
+          </div>
+        </div>
+      </div>
+      <!-- pagination -->
+      <div class="swiper-pagination"></div>
+      <!-- next prev button -->
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-button-next"></div>
+
+    </section>
+
+    <!-- Home Welcome -->
+    <section class="home-welcome">
+      <div class="home-text">
+        <p class="home-title">WELCOME TO BEAN BOUTIQUE</p>
+
+        <h2>A Perfect Cup, A Perfect Moment</h2>
+
+        <p class="home-description">
+          Welcome to Bean Boutique, your cozy destination for quality coffee
+          and delightful moments. 
+          <!-- Discover our carefully selected coffee
+          blends, rich flavours, and handcrafted drinks made to brighten
+          your day. Whether you need your morning coffee or a relaxing
+          afternoon treat, we have something special for you. -->
+        </p>
+
+        <a href="coffees.html" class="home-explore-btn">
+          Explore Our Coffee
+        </a>
+      </div>
+    </section>
+
+    
+<!-- Best Seller Items -->
+
+<section class="best-sellers">
+    <div class="best-sellers-heading">
+        <p>OUR CUSTOMER FAVOURITES</p>
+        <h2>Best Sellers</h2>
+        <span>Discover the coffee drinks our customers love the most.</span>
+    </div>
+
+    <div class="best-sellers-container">
+      
+        <!-- Best Seller:1 -->
+        <div class="best-seller-card">
+            <div class="best-seller-image">
+                <span class="best-seller-label">BEST SELLER</span>
+                <img src="images/coffee_01.jpg" alt="Spanish Latte">
+            </div>
+            <div class="best-seller-info">
+                <h3>Spanish Latte</h3>
+                <p>A smooth espresso blended with creamy milk and a touch of sweetness.</p>
+                <div class="best-seller-bottom">
+                    <span>MMK 6,500</span>
+                    <a href="coffees.html">View Coffee</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Best Seller:2 -->
+        <div class="best-seller-card">
+            <div class="best-seller-image">
+                <span class="best-seller-label">CUSTOMER FAVOURITE</span>
+                <img src="images/coffee_04.jpg" alt="Iced Mocha">
+            </div>
+            <div class="best-seller-info">
+                <h3>Iced Mocha</h3>
+                <p>A delicious combination of rich espresso, chocolate and chilled milk.</p>
+                <div class="best-seller-bottom">
+                    <span>MMK 7,000</span>
+                    <a href="coffees.html">View Coffee</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Best Seller 3 -->
+        <div class="best-seller-card">
+            <div class="best-seller-image">
+                <span class="best-seller-label">MUST TRY</span>
+                <img src="images/coffee_10.jpg" alt="Strawberry Matcha">
+            </div>
+            <div class="best-seller-info">
+                <h3>Strawberry Matcha</h3>
+                <p>A refreshing mix of sweet strawberry and smooth Japanese matcha.</p>
+                <div class="best-seller-bottom">
+                    <span>MMK 7,500</span>
+                    <a href="coffees.html">View Coffee</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="best-sellers-more">
+        <a href="coffees.html">All Coffees</a>
+    </div>
+</section>
+
+     
+  </main>
+
+  <!--3: Footer Area -->
+  <footer class="shop-footer-container">
+    <div>
+      <p>
+        &copy; SPRING-2026 Front End Web Development
+        All rights reserved
+      </p>
+    </div>
+    <div>
+      <p class="shop-footer-built-name">
+        Built by Aye Chan Mon_NCCID <br>
+        Strategy First International College
+      </p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+  <!-- Customize JS -->
+  <script src="js/script.js"></script>
+  <script>
+    const mySwiper = new Swiper(".shop-swiper-container", {
+      loop: true,
+      speed: 1500, /*1000ms=1sec sliding*/
+      autoplay: {
+        delay: 2500,
+        disableOnInteraction: false,
+        pauseOnMouseEnter: true,
+      },
+      // pagination
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true
+      },
+      // next-prev
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev"
+      }
+    })
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Subscriptions Page</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Customize CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/subscriptions.css">
+</head>
+
+<body>
+  <!-- 1: Header Area -->
+  <header class="shop-header-container">
+    <nav class="navbar navbar-expand-lg px-3">
+      <a href="index.html" class="navbar-brand fw-bold shop-logo">
+        Bean Boutique Coffee Shop
+      </a>
+      <div class="d-flex align-items-center order-lg-last ms-auto">
+        <!-- cart -->
+        <a href="cart.html" class="btn me-2 me-lg-0 text-decoration-none position-relative
+                shop-cart-outline    ">
+          <i class="bi bi-basket-fill"></i>
+          <span class="d-none d-sm-inline ms-1">Cart</span>
+          <span class="position-absolute top-0 start-100 
+                translate-middle badge rounded-pill bg-danger shop-cart-badge" id="shopCartBadge">
+            0
+          </span>
+        </a>
+        <!-- Hamburger -->
+        <button type="button" class="navbar-toggler"
+                data-bs-toggle="offcanvas"
+                data-bs-target="#shopNavLinks"
+                aria-controls="shopNavLinks">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+      
+      <!-- Sidebar Menu -->
+      <div class="offcanvas-lg offcanvas-end"
+          tabindex="-1" id="shopNavLinks">
+
+      <!-- Sidebar Header -->
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title">
+            Bean Boutique
+        </h5>
+
+        <button type="button" 
+            class="btn-close"
+            data-bs-dismiss="offcanvas"
+            data-bs-target="#shopNavLinks">
+        </button>
+      </div>
+
+      <!-- Sidebar Body -->
+      <div class="offcanvas-body">
+        <ul class="navbar-nav mb-2 mb-lg-0 fw-semibold">
+          <li class="nav-item">
+            <a href="index.html" class="nav-link">Home</a>
+          </li>
+          <li class="nav-item">
+            <a href="coffees.html" class="nav-link">Coffee Selection</a>
+          </li>
+          <li class="nav-item">
+            <a href="equipments.html" class="nav-link">Brewing Equipment</a>
+          </li>
+          <li class="nav-item">
+            <a href="events.html" class="nav-link">Events and Workshops</a>
+          </li>
+          <li class="nav-item">
+            <a href="subscriptions.html" class="nav-link active">Special Offers and Subscriptions</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    </nav>
+  </header>
+
+  <!--2: Main Area-->
+   <main>
+        <!-- Pricing Plan Section -->
+         <section class="container py-5 my-3 shop-price-container"
+         id="shopPriceContainer">
+         <!-- Pricing Plan Header -->
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Our Subscription Plans</h2>
+                <p class="text-muted">Choose best plan</p>
+                <!-- Billing Switch Section -->
+                 <div class="shop-bill-container">
+                    <span>Monthly</span>
+                    <div class="form-check form-switch">
+                        <input type="checkbox" class="form-check-input"
+                            id="shopBillToggle">
+                    </div>
+                    <span>Yearly</span>
+                    <span class="badge bg-success">Save20%</span>
+                 </div>
+            </div>
+            <!-- Pricing Plan Body -->
+             <div class="row g-4 shop-price-card-container">
+                <!-- Pricing card 1 -->
+                 <div class="col-lg-4 col-md-6">
+                    <div class="shop-price-card mb-4">
+                        <h3>Basic</h3>
+                        <p class="text-muted">Pricing Card 1</p>
+                        <div class="shop-price-area">
+                            <h2>
+                                $<span class="shop-price" 
+                                 data-monthly="5"
+                                 data-yearly="48">5</span>
+                            </h2>
+                            <small class="shop-period">/month</small>
+                            <p class="shop-old-price d-none">$60/year</p>
+                        </div>
+                        <hr>
+                        <ul>
+                            <li>✔️ Feature 1</li>
+                            <li>✔️ Feature 2</li>
+                            <li>✔️ Feature 3</li>
+                            <li>✔️ Feature 4</li>
+                            <li>✔️ Feature 5</li>
+                        </ul>
+                        <button class="btn btn-outline-primary w-100
+                            shop-price-btn" data-plan="PricingCard1">
+                            Subscribe Now
+                        </button>
+                    </div>
+                 </div>
+                <!-- Pricing card 2 -->
+                 <div class="col-lg-4 col-md-6">
+                    <div class="shop-price-card shop-popular">
+                        <span class="shop-popular-badge">Most Popular</span>
+                        <h3>Standard</h3>
+                        <p class="text-muted">Pricing Card 2</p>
+                        <div class="shop-price-area">
+                            <h2>
+                                $<span class="shop-price" 
+                                 data-monthly="15"
+                                 data-yearly="144">15</span>
+                            </h2>
+                            <small class="shop-period">/month</small>
+                            <p class="shop-old-price d-none">$180/year</p>
+                        </div>
+                        <hr>
+                        <ul>
+                            <li>✔️ Feature 1</li>
+                            <li>✔️ Feature 2</li>
+                            <li>✔️ Feature 3</li>
+                            <li>✔️ Feature 4</li>
+                            <li>✔️ Feature 5</li>
+                        </ul>
+                        <button class="btn btn-outline-primary w-100
+                            shop-price-btn" data-plan="PricingCard2">
+                            Subscribe Now
+                        </button>
+                    </div>
+                 </div>
+                <!-- Pricing card 3 -->
+                 <div class="col-lg-4 col-md-6">
+                    <div class="shop-price-card mb-4">
+                        <h3>Profesion</h3>
+                        <p class="text-muted">Pricing Card 3</p>
+                        <div class="shop-price-area">
+                            <h2>
+                                $<span class="shop-price" 
+                                 data-monthly="30"
+                                 data-yearly="288">30</span>
+                            </h2>
+                            <small class="shop-period">/month</small>
+                            <p class="shop-old-price d-none">$360/year</p>
+                        </div>
+                        <hr>
+                        <ul>
+                            <li>✔️ Feature 1</li>
+                            <li>✔️ Feature 2</li>
+                            <li>✔️ Feature 3</li>
+                            <li>✔️ Feature 4</li>
+                            <li>✔️ Feature 5</li>
+                        </ul>
+                        <button class="btn btn-outline-primary w-100
+                            shop-price-btn" data-plan="PricingCard3">
+                            Subscribe Now
+                        </button>
+                    </div>
+                 </div>
+             </div>
+         </section>
+    </main>
+
+  <!--3: Footer Area -->
+  <footer class="shop-footer-container">
+    <div>
+      <p>
+        &copy; SPRING-2026 Front End Web Development
+        All rights reserved
+      </p>
+    </div>
+    <div>
+      <p class="shop-footer-built-name">
+        Built by Aye Chan Mon_NCCID <br>
+        Strategy First International College
+      </p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+  </script>
+  <!-- Customize JS -->
+  <script src="js/script.js"></script>
+  <script src="js/subscriptions.js"></script>
+</body>
+
+</html>
